@@ -1,34 +1,8 @@
 {
- "stand": "2026-11-28T17:12",
+ "stand": "2026-11-29T06:11",
  "brand": "5629189",
  "quelle": "Metricool-Connector",
  "posts": [
-  {
-   "id": 433824842,
-   "datum": "2026-11-24",
-   "uhrzeit": "09:15",
-   "typ": "REEL",
-   "netzwerke": [
-    "instagram"
-   ],
-   "status": "PUBLISHED",
-   "text": "Hör auf, am Produkt zu bauen, das keiner will.  Wir verstecken uns ganz häufig darin, etwas zu bauen, ohne zu wissen, ob der Markt das überh",
-   "url": "https://www.instagram.com/reel/DgHgNm0Dxwv/",
-   "entwurf": false
-  },
-  {
-   "id": 433825575,
-   "datum": "2026-11-24",
-   "uhrzeit": "09:15",
-   "typ": "REEL",
-   "netzwerke": [
-    "instagram"
-   ],
-   "status": "PENDING",
-   "text": "Hör auf, am Produkt zu bauen, das keiner will.  Wir verstecken uns ganz häufig darin, etwas zu bauen, ohne zu wissen, ob der Markt das überh",
-   "url": "",
-   "entwurf": true
-  },
   {
    "id": 433821270,
    "datum": "2026-11-25",
