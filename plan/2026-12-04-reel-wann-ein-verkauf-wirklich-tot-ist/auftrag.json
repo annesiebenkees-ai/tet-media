@@ -12,5 +12,9 @@
  "medien": [
   "https://raw.githubusercontent.com/annesiebenkees-ai/tet-media/main/plan/2026-12-04-reel-wann-ein-verkauf-wirklich-tot-ist/reel.mp4"
  ],
- "cover": "https://raw.githubusercontent.com/annesiebenkees-ai/tet-media/main/plan/2026-12-04-reel-wann-ein-verkauf-wirklich-tot-ist/cover.png"
+ "cover": "https://raw.githubusercontent.com/annesiebenkees-ai/tet-media/main/plan/2026-12-04-reel-wann-ein-verkauf-wirklich-tot-ist/cover.png",
+ "gepostet": "2026-12-02T13:56:00+01:00",
+ "metricool_id": "450944359",
+ "status": "gepostet",
+ "fest_eingeplant": true
 }
