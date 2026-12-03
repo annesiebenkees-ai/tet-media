@@ -1,34 +1,8 @@
 {
- "stand": "2026-12-02T16:12",
+ "stand": "2026-12-03T06:11",
  "brand": "5629189",
  "quelle": "Metricool-Connector",
  "posts": [
-  {
-   "id": 439896741,
-   "datum": "2026-11-28",
-   "uhrzeit": "17:00",
-   "typ": "POST",
-   "netzwerke": [
-    "instagram"
-   ],
-   "status": "PUBLISHED",
-   "text": "Viele starten beim Content und fragen sich dann, warum nichts zündet. Weil der Schritt davor fehlt.  Deine Säulen entstehen nicht im Tool. S",
-   "url": "https://www.instagram.com/p/DgSo8zYiPH1/",
-   "entwurf": false
-  },
-  {
-   "id": 439897651,
-   "datum": "2026-11-28",
-   "uhrzeit": "17:00",
-   "typ": "POST",
-   "netzwerke": [
-    "instagram"
-   ],
-   "status": "PENDING",
-   "text": "Viele starten beim Content und fragen sich dann, warum nichts zündet. Weil der Schritt davor fehlt.  Deine Säulen entstehen nicht im Tool. S",
-   "url": "",
-   "entwurf": true
-  },
   {
    "id": 450943130,
    "datum": "2026-12-02",
@@ -38,7 +12,7 @@
     "instagram"
    ],
    "status": "PUBLISHED",
-   "text": "Deine Anzeige verspricht Feierabend, dein Webinar redet über Mitarbeiter.  Das fällt oft erst auf, wenn jemand von außen fragt: Welches Prob",
+   "text": "Deine Anzeige verspricht Feierabend, dein Webinar redet über Mitarbeiter. Das fällt oft erst auf, wenn jemand von außen fragt: Welches Probl",
    "url": "https://www.instagram.com/reel/DgcnZhSAgRU/",
    "entwurf": false
   },
@@ -51,7 +25,7 @@
     "instagram"
    ],
    "status": "PENDING",
-   "text": "Diese Frage macht deinen Preis klein, bevor er überhaupt fällt.  Denk mal nicht an einen rosa Elefanten. Genau das passiert im Kopf deines G",
+   "text": "Diese Frage macht deinen Preis klein, bevor er überhaupt fällt. Denk mal nicht an einen rosa Elefanten. Genau das passiert im Kopf deines Ge",
    "url": "",
    "entwurf": false
   },
@@ -64,7 +38,7 @@
     "instagram"
    ],
    "status": "PENDING",
-   "text": "Viele Coaches geben nach dem ersten Nein zu früh auf. Dabei ist der Sale an der Stelle noch gar nicht vorbei.  Für mich ist ein Sale erst da",
+   "text": "Viele Coaches geben nach dem ersten Nein zu früh auf. Dabei ist der Sale an der Stelle noch gar nicht vorbei. Für mich ist ein Sale erst dan",
    "url": "",
    "entwurf": false
   }
