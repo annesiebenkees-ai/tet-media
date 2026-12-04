@@ -7,8 +7,11 @@
  "thema": "Bea Social Media Co-Working",
  "caption": "",
  "blogId": 5629189,
- "status": "bereit",
+ "status": "gepostet",
  "erstellt": "2026-12-04T11:33",
+ "gepostet": "2026-12-04T11:39:00+01:00",
+ "metricool_id": 453896915,
+ "fest_eingeplant": true,
  "medien": [
   "https://raw.githubusercontent.com/annesiebenkees-ai/tet-media/main/plan/2026-12-04-story-bea-social-media-co-working/IMG_0030-ut.mp4"
  ]
