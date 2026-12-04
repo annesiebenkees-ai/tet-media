@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T16:12",
+ "stand": "2026-12-04T12:11",
  "brand": "5629189",
  "quelle": "Metricool-Connector",
  "posts": [
@@ -12,7 +12,7 @@
     "instagram"
    ],
    "status": "PUBLISHED",
-   "text": "Deine Anzeige verspricht Feierabend, dein Webinar redet über Mitarbeiter. Das fällt oft erst auf, wenn jemand von außen fragt: Welches Probl",
+   "text": "Deine Anzeige verspricht Feierabend, dein Webinar redet über Mitarbeiter. Das fällt oft erst auf, wenn jemand von außen fragt: Welches Prob",
    "url": "https://www.instagram.com/reel/DgcnZhSAgRU/",
    "entwurf": false
   },
@@ -25,8 +25,34 @@
     "instagram"
    ],
    "status": "PUBLISHED",
-   "text": "Diese Frage macht deinen Preis klein, bevor er überhaupt fällt. Denk mal nicht an einen rosa Elefanten. Genau das passiert im Kopf deines Ge",
+   "text": "Diese Frage macht deinen Preis klein, bevor er überhaupt fällt. Denk mal nicht an einen rosa Elefanten. Genau das passiert im Kopf deines G",
    "url": "https://www.instagram.com/reel/DgfM5pzBVWt/",
+   "entwurf": false
+  },
+  {
+   "id": 453901472,
+   "datum": "2026-12-04",
+   "uhrzeit": "11:45",
+   "typ": "STORY",
+   "netzwerke": [
+    "instagram"
+   ],
+   "status": "PUBLISHED",
+   "text": "",
+   "url": "https://www.instagram.com/stories/the_escapetheory/4044660535491622724",
+   "entwurf": false
+  },
+  {
+   "id": 453901499,
+   "datum": "2026-12-04",
+   "uhrzeit": "11:46",
+   "typ": "POST",
+   "netzwerke": [
+    "instagram"
+   ],
+   "status": "PUBLISHED",
+   "text": "Unsere Kunden haben jede Woche 6 bis 10 reguläre Calls — zu jedem Fachgebiet, das sie gerade brauchen: Funnel, Ads, Angebot, Sales, Content,",
+   "url": "https://www.instagram.com/p/DghhqBUEqJE/",
    "entwurf": false
   },
   {
@@ -38,7 +64,7 @@
     "instagram"
    ],
    "status": "PENDING",
-   "text": "Viele Coaches geben nach dem ersten Nein zu früh auf. Dabei ist der Sale an der Stelle noch gar nicht vorbei. Für mich ist ein Sale erst dan",
+   "text": "Viele Coaches geben nach dem ersten Nein zu früh auf. Dabei ist der Sale an der Stelle noch gar nicht vorbei. Für mich ist ein Sale erst da",
    "url": "",
    "entwurf": false
   }
