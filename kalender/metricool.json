@@ -1,40 +1,6 @@
 {
-  "stand": "2026-12-08T17:10",
+  "stand": "2026-12-09T06:11",
   "brand": "5629189",
   "quelle": "Metricool-Connector",
-  "posts": [
-    {
-      "id": 453901472,
-      "datum": "2026-12-04",
-      "uhrzeit": "11:45",
-      "typ": "STORY",
-      "netzwerke": ["instagram"],
-      "status": "PUBLISHED",
-      "text": "",
-      "url": "https://www.instagram.com/stories/the_escapetheory/4044660535491622724",
-      "entwurf": false
-    },
-    {
-      "id": 453901499,
-      "datum": "2026-12-04",
-      "uhrzeit": "11:46",
-      "typ": "POST",
-      "netzwerke": ["instagram"],
-      "status": "PUBLISHED",
-      "text": "Unsere Kunden haben jede Woche 6 bis 10 reguläre Calls — zu jedem Fachgebiet, das sie gerade brauchen: Funnel, Ads, Angebot, Sales, Content,",
-      "url": "https://www.instagram.com/p/DghhqBUEqJE/",
-      "entwurf": false
-    },
-    {
-      "id": 450944359,
-      "datum": "2026-12-04",
-      "uhrzeit": "14:00",
-      "typ": "REEL",
-      "netzwerke": ["instagram"],
-      "status": "PUBLISHED",
-      "text": "Viele Coaches geben nach dem ersten Nein zu früh auf. Dabei ist der Sale an der Stelle noch gar nicht vorbei.  Für mich ist ein Sale erst da",
-      "url": "https://www.instagram.com/reel/Dghw_S4sq3j/",
-      "entwurf": false
-    }
-  ]
+  "posts": []
 }
