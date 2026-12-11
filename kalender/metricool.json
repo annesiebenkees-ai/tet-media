@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T11:11",
+ "stand": "2026-12-11T17:11",
  "brand": "5629189",
  "quelle": "Metricool-Connector",
  "posts": [
@@ -8,7 +8,9 @@
    "datum": "2026-12-11",
    "uhrzeit": "08:00",
    "typ": "STORY",
-   "netzwerke": ["instagram"],
+   "netzwerke": [
+    "instagram"
+   ],
    "status": "PUBLISHED",
    "text": "",
    "url": "https://www.instagram.com/stories/the_escapetheory/4049621754086905324",
@@ -19,7 +21,9 @@
    "datum": "2026-12-11",
    "uhrzeit": "08:00",
    "typ": "POST",
-   "netzwerke": ["instagram"],
+   "netzwerke": [
+    "instagram"
+   ],
    "status": "PUBLISHED",
    "text": "Unsere Kunden haben jede Woche 6 bis 10 reguläre Calls — zu jedem Fachgebiet, das sie gerade brauchen: Funnel, Ads, Angebot, Sales, Content,",
    "url": "https://www.instagram.com/p/DgzJc3vgBsD/",
@@ -30,7 +34,9 @@
    "datum": "2026-12-11",
    "uhrzeit": "11:25",
    "typ": "POST",
-   "netzwerke": ["instagram"],
+   "netzwerke": [
+    "instagram"
+   ],
    "status": "PUBLISHED",
    "text": "Kann die KI nicht einfach meinen Podcast nehmen und daraus Reels schneiden?  Gestern Abend kam die Frage im Gruppencall auf. Seit heute früh",
    "url": "https://www.instagram.com/p/DgzgwXEnKJr/",
@@ -41,7 +47,9 @@
    "datum": "2026-12-11",
    "uhrzeit": "11:46",
    "typ": "POST",
-   "netzwerke": ["instagram"],
+   "netzwerke": [
+    "instagram"
+   ],
    "status": "PUBLISHED",
    "text": "Kann die KI nicht einfach meinen Podcast nehmen und daraus Reels schneiden?  Gestern Abend kam die Frage im Gruppencall auf. Seit heute früh",
    "url": "https://www.instagram.com/p/DgzjDY0DSIE/",
@@ -52,9 +60,11 @@
    "datum": "2026-12-11",
    "uhrzeit": "11:54",
    "typ": "REEL",
-   "netzwerke": ["instagram"],
+   "netzwerke": [
+    "instagram"
+   ],
    "status": "PUBLISHED",
-   "text": "# Warum jede Uhrzeit für ein Live-Webinar die falsche ist    👇 Kommentiere ANALYSE und buch dir dein Gespräch mit uns, um Teil des Inner Ci",
+   "text": "# Warum jede Uhrzeit für ein Live-Webinar die falsche ist    👇 Kommentiere ANALYSE und buch dir dein Gespräch mit uns, um Teil des Inner Cir",
    "url": "https://www.instagram.com/reel/DgzkAiDJKHF/",
    "entwurf": false
   },
@@ -63,10 +73,25 @@
    "datum": "2026-12-11",
    "uhrzeit": "12:15",
    "typ": "POST",
-   "netzwerke": ["instagram"],
-   "status": "PENDING",
+   "netzwerke": [
+    "instagram"
+   ],
+   "status": "PUBLISHED",
    "text": "Kann die KI nicht einfach meinen Podcast nehmen und daraus Reels schneiden?  Gestern Abend kam die Frage im Gruppencall auf. Seit heute früh",
-   "url": "",
+   "url": "https://www.instagram.com/p/DgzmgMrkrNp/",
+   "entwurf": false
+  },
+  {
+   "id": 463862904,
+   "datum": "2026-12-11",
+   "uhrzeit": "13:42",
+   "typ": "TRIAL_REEL",
+   "netzwerke": [
+    "instagram"
+   ],
+   "status": "PUBLISHED",
+   "text": "Kann die KI nicht einfach meinen Podcast nehmen und daraus Reels schneiden? Genau dieses Tool steht seit heute im Portal: Podcast, Gruppenca",
+   "url": "https://www.instagram.com/reel/DgzwRgJoRnz/",
    "entwurf": false
   }
  ]
