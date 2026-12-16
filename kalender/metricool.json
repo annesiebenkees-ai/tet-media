@@ -1,6 +1,9 @@
 {
- "stand": "2026-12-16T06:11",
+ "stand": "2026-12-16T12:11",
  "brand": "5629189",
  "quelle": "Metricool-Connector",
- "posts": []
+ "posts": [
+  { "id": 470860248, "datum": "2026-12-16", "uhrzeit": "10:59", "typ": "STORY", "netzwerke": ["instagram"], "status": "PUBLISHED", "text": "", "url": "https://www.instagram.com/stories/the_escapetheory/4053334981484183694", "entwurf": false },
+  { "id": 470860358, "datum": "2026-12-16", "uhrzeit": "11:01", "typ": "STORY", "netzwerke": ["instagram"], "status": "PUBLISHED", "text": "", "url": "https://www.instagram.com/stories/the_escapetheory/4053338158987903736", "entwurf": false }
+ ]
 }
